@@ -8,6 +8,7 @@ Código de tres artículos de [rubentejera.com](https://rubentejera.com/) sobre 
 | `propiedades/` | Property-based testing: [pruebas basadas en propiedades](https://rubentejera.com/pruebas-basadas-en-propiedades/) | Dos ejemplos en verde y una propiedad que encuentra el fallo con un céntimo entre dos personas |
 | `propiedades/python/` | El mismo artículo, en Python | La propiedad de la suma con Hypothesis: falla con `round` y pasa repartiendo el resto con `divmod` |
 | `especificacion/` | [Spec-driven development (SDD): qué es y cuándo usarlo](https://rubentejera.com/spec-driven-development/) | Criterios de aceptación con identificador y un test que comprueba que cada uno tiene el suyo |
+| `especificacion-spec-kit/` | El mismo artículo, con el formato de Spec Kit | Requisitos `- **FR-001**:` en `specs/NNN-nombre/spec.md` y un test de trazabilidad con el número de la funcionalidad (`001 FR-001`) y una guarda para los requisitos con otro formato |
 
 El historial va paso a paso: cada commit es un momento del artículo.
 

@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-24.04
     strategy:
       matrix:
-        ejemplo: [mutacion, propiedades, especificacion]
+        ejemplo: [mutacion, propiedades, especificacion, especificacion-spec-kit]
         # La versión de .node-version y la LTS activa.
         node: ['24.22.3', '26.13.1']
     defaults:
