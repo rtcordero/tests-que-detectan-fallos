@@ -31,3 +31,17 @@ jobs:
       - run: npm test
       - if: matrix.ejemplo == 'mutacion'
         run: npm run test:mutacion
+
+  python:
+    name: propiedades en Python 3.14
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: propiedades/python
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14.11'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q

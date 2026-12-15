@@ -1,3 +1,3 @@
 def dividir_cuenta(total_en_centimos, personas):
-    parte = round(total_en_centimos / personas)
-    return [parte] * personas
+    base, resto = divmod(total_en_centimos, personas)
+    return [base + 1 if i < resto else base for i in range(personas)]

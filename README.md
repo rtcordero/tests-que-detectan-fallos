@@ -6,6 +6,7 @@ Código de tres artículos de [rubentejera.com](https://rubentejera.com/) sobre 
 | --- | --- | --- |
 | `mutacion/` | Mutation testing: [pruebas de mutación con Stryker](https://rubentejera.com/pruebas-de-mutacion/) | Una cobertura del 100 % que no detecta un fallo en el límite, y los tests que lo arreglan |
 | `propiedades/` | Property-based testing: [pruebas basadas en propiedades](https://rubentejera.com/pruebas-basadas-en-propiedades/) | Dos ejemplos en verde y una propiedad que encuentra el fallo con un céntimo entre dos personas |
+| `propiedades/python/` | El mismo artículo, en Python | La propiedad de la suma con Hypothesis: falla con `round` y pasa repartiendo el resto con `divmod` |
 | `especificacion/` | [Spec-driven development (SDD): qué es y cuándo usarlo](https://rubentejera.com/spec-driven-development/) | Criterios de aceptación con identificador y un test que comprueba que cada uno tiene el suyo |
 
 El historial va paso a paso: cada commit es un momento del artículo.
@@ -24,6 +25,15 @@ npm test
 ```
 
 En `mutacion/`, además, `npm run test:mutacion` pasa Stryker; la CI falla si algún mutante sobrevive.
+
+En `propiedades/python/` (Python 3.14):
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest -q
+```
 
 ## Qué hizo la IA
 
